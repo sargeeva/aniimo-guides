@@ -56,6 +56,33 @@ footer{color:var(--ink-2);font-size:13px;padding:24px 0 48px}
 </header>
 <main class="wrap">
   <div class="guides">
+    <a class="guide" href="events/">
+      <div class="pic" style="background:linear-gradient(135deg,#6e5ce6,#3f8de0 60%,#2f9e6e);display:grid;place-items:center"><svg viewBox="0 0 100 100" width="110" height="110" aria-hidden="true"><rect x="12" y="20" width="76" height="68" rx="10" fill="rgba(255,255,255,.92)"/><rect x="12" y="20" width="76" height="18" rx="10" fill="#c8394a"/><rect x="28" y="10" width="8" height="18" rx="4" fill="#fff"/><rect x="64" y="10" width="8" height="18" rx="4" fill="#fff"/><g fill="#6e5ce6"><rect x="22" y="46" width="12" height="10" rx="2"/><rect x="44" y="46" width="12" height="10" rx="2"/><rect x="66" y="46" width="12" height="10" rx="2"/><rect x="22" y="64" width="12" height="10" rx="2"/><rect x="44" y="64" width="12" height="10" rx="2" fill="#2f9e6e"/></g></svg></div>
+      <div class="body">
+        <h2>Event calendar <span class="tag">New</span></h2>
+        <p>Every timed event, shown in your local time for your server.</p>
+        <ul><li>Live now, with countdowns to the end</li><li>What's coming up and when it starts</li><li>Six-week timeline</li></ul>
+        <span class="go">Open calendar →</span>
+      </div>
+    </a>
+    <a class="guide" href="starfrost-festival/" data-end='{"1":1800489599,"2":1800489599,"3":1800489599}'>
+      <div class="pic"><img class="contain" src="starfrost-festival/assets/UI_Img_Event_Pet_DressUp2.webp" alt="" style="background:linear-gradient(135deg,#123a63,#2f78c9 55%,#c8394a 140%)"></div>
+      <div class="body">
+        <h2>Starfrost Festival <span class="tag">Event</span></h2>
+        <p>The year-end festival, <span data-time='{"1":1797559200,"2":1797588000,"3":1797602400}' data-format="date">Dec 18</span> – <span data-time='{"1":1800489599,"2":1800489599,"3":1800489599}' data-format="date">Jan 20</span>.</p>
+        <ul><li>Daily Gift Spots and Starfrost Flowers</li><li>Every Starfrost Shop item and price</li><li>Celebration rewards and the Starfrost Ode Home Season</li></ul>
+        <span class="go">Open guide →</span>
+      </div>
+    </a>
+    <a class="guide" href="resonance-fantasia/" data-end='{"1":1797451199,"2":1797479999,"3":1797494399}'>
+      <div class="pic"><img class="contain" src="resonance-fantasia/assets/jaguaraun.webp" alt="" style="background:linear-gradient(135deg,#141a3d,#2f3f99 60%,#f2b632)"></div>
+      <div class="body">
+        <h2>Resonance Fantasia <span class="tag">Event</span></h2>
+        <p>Catch the thunder-chasing Jaguaraun. Ends <span data-time='{"1":1797451199,"2":1797479999,"3":1797494399}'>Dec 17</span>.</p>
+        <ul><li>Companion Mode: friends' catches count toward your quests</li><li>Every Fantasia Survey quest and reward</li><li>Thundercharge Cluster and Fantasia Mark explained</li></ul>
+        <span class="go">Open guide →</span>
+      </div>
+    </a>
     <a class="guide" href="rv-crop-planner/">
       <div class="pic"><img class="contain" src="rv-crop-planner/assets/ui_item_4001005.webp" alt="" style="background:linear-gradient(135deg,#2f6f4f,#3f8de0 60%,#e8b02b 130%)"></div>
       <div class="body">
@@ -111,6 +138,7 @@ footer{color:var(--ink-2);font-size:13px;padding:24px 0 48px}
       </div>
     </a>
   </div>
+  <div data-server-picker style="margin:18px 0 0"></div>
   <div class="about">Guides are checked against the <b>Dec 9, 2026</b> game update (Season 2). The Egg Heist page shows the Season 2 loot, ranks and collectibles. Numbers come from the game's client data files. Anything the server decides (like drop odds) is marked on each page.</div>
 </main>
 <footer class="wrap">Fan-made. Aniimo and its assets belong to their respective owners.</footer>
@@ -121,5 +149,6 @@ document.getElementById("themeBtn").addEventListener("click",()=>{
 });
 try{const t=localStorage.getItem("fg-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}
 </script>
+<script src="assets/server.js"></script>
 </body>
 </html>
