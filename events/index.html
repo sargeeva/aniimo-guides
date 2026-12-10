@@ -16,8 +16,8 @@ a{color:var(--accent)}
 header.hero{background:linear-gradient(135deg,#6e5ce6 0%,#3f8de0 60%,#2f9e6e 130%);color:#fff;padding:36px 0 28px;position:relative}
 .hero h1{font-size:clamp(28px,5vw,42px);margin:0 0 6px}.hero p{margin:0;max-width:640px;opacity:.95}
 .themebtn{position:absolute;top:12px;right:16px;background:rgba(255,255,255,.2);color:#fff;border:0;border-radius:99px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
-.bar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:14px}
-.bar .tz{background:rgba(255,255,255,.18);border-radius:99px;padding:5px 12px;font-size:14px;font-weight:600}
+.picker-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:14px}
+.picker-row .tz{background:rgba(255,255,255,.18);border-radius:99px;padding:5px 12px;font-size:14px;font-weight:600}
 nav.toc{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line)}
 nav.toc .wrap{display:flex;gap:4px;overflow-x:auto;padding:8px 16px;scrollbar-width:none}
 nav.toc a{white-space:nowrap;text-decoration:none;color:var(--ink-2);padding:6px 12px;border-radius:999px;font-size:14px}
@@ -69,7 +69,7 @@ footer{color:var(--ink-2);font-size:13px;padding:30px 0 50px}
     <div style="font-size:14px;margin-bottom:10px"><a href="../" style="color:#fff;opacity:.92">← Aniimo Guides</a> · <a href="../starfrost-festival/" style="color:#fff;opacity:.92">Starfrost Festival</a> · <a href="../resonance-fantasia/" style="color:#fff;opacity:.92">Resonance Fantasia</a></div>
     <h1>Event calendar</h1>
     <p>Every timed event in the game, with start and end times converted to your local time. Pick the server you play on, since each server runs events on its own clock.</p>
-    <div class="bar"><div data-server-picker></div><span class="tz">Showing <span data-tz-name>your local time</span></span></div>
+    <div class="picker-row"><div data-server-picker></div><span class="tz">Showing <span data-tz-name>your local time</span></span></div>
   </div>
 </header>
 <nav class="toc"><div class="wrap"><a href="#live">Live now</a><a href="#upcoming">Coming up</a><a href="#timeline">Timeline</a><a href="#ended">Recently ended</a></div></nav>
